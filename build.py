@@ -9,7 +9,7 @@ MICROSOFT = 'https://apps.microsoft.com/detail/9N24XC2WT2M2?cid=website_site'
 EN = dict(
     lang='en', path='', other='uk/', other_name='Українська', other_lang='uk', up='',
     title='Studio Docs: sign, fill in and edit PDFs offline',
-    description='A PDF editor for Windows and Android. Sign, fill in forms, correct the original text and use planners. Works offline, no account, one payment.',
+    description='A PDF editor for Windows and Android. Sign, fill in forms, edit the original text and pictures, and use planners. Works offline, no account, one payment.',
     skip='Skip to content', what='What it does', questions='Questions',
     h1='Sign a PDF without printing it',
     intro='Studio Docs is a PDF editor for Windows and Android. It works offline, needs no account, and you pay for it once.',
@@ -26,6 +26,9 @@ EN = dict(
     text='Correct a mistake in the original text',
     text_p='“Work starts on 4 <mark>Janary</mark>.” Tap the line, fix the word, and the PDF itself changes. You do not cover it with a white box, and you do not need the Word file.',
     text_alt='The dialog that edits a line of the original PDF text',
+    move='Move the picture, or swap it',
+    move_p='Tap a photo, a logo or a line of text that is already in the PDF. Drag it, pull the corner to resize it, delete it, or put your own picture in its place. You can add photos and logos too.',
+    move_alt='A property flyer open in Studio Docs on Windows with its photo selected and resized',
     plan='Write in a planner that works like one',
     plan_p='Tap a month and the planner opens it, because links inside the PDF work. Write with a pen or a finger, highlight, add notes and bookmarks, and search every page.',
     plan_alt='A 2027 planner on an Android tablet with highlighting and handwriting',
@@ -33,7 +36,7 @@ EN = dict(
     phone_p='The tools sit at the bottom, within reach of your thumb. Open a PDF from email or a messenger with Share, sign it, and send the copy back.',
     phone_alts=['Documents on a phone, shown with their covers', 'A signed form on a phone', 'Search in a PDF on a phone'],
     more='It also does this',
-    more_items=['Combines several PDFs into one', 'Reorders, rotates, removes and extracts pages', 'Adds shapes, dates, page numbers and stamps such as Approved', 'Keeps a signature for the next document', 'Lists everything you changed before you save', 'Opens several documents in tabs', 'Runs in 10 languages, including English and Ukrainian'],
+    more_items=['Combines several PDFs into one', 'Turns photos of receipts or papers into a PDF', 'Reorders, rotates, removes and extracts pages', 'Adds shapes, dates, page numbers and stamps such as Approved', 'Keeps a signature for the next document', 'Lists everything you changed before you save', 'Opens several documents in tabs', 'Runs in 10 languages, including English and Ukrainian'],
     less='It does not do this',
     less_items=['Recognise text in scans. You can sign and write on a scan, but not edit its words.', 'Certificate signatures. Your signature is visible ink on the page.', 'Convert PDFs to Word or Excel.', 'Real-time work by several people in one file.'],
     faq=[
@@ -58,7 +61,7 @@ EN = dict(
 UK = dict(
     lang='uk', path='uk/', other='../', other_name='English', other_lang='en', up='../',
     title='Studio Docs: підписуйте, заповнюйте й редагуйте PDF без інтернету',
-    description='Редактор PDF для Windows і Android. Підпис, форми, виправлення оригінального тексту й планери. Без інтернету, без акаунта, одна оплата.',
+    description='Редактор PDF для Windows і Android. Підпис, форми, редагування тексту й картинок, планери. Без інтернету, без акаунта, одна оплата.',
     skip='До змісту', what='Що вміє', questions='Запитання',
     h1='Підписуйте PDF без друку',
     intro='Studio Docs — редактор PDF для Windows і Android. Працює без інтернету й без акаунта, а платите ви один раз.',
@@ -75,6 +78,9 @@ UK = dict(
     text='Виправляйте помилки в самому тексті',
     text_p='«Work starts on 4 <mark>Janary</mark>.» Торкніться рядка, виправте слово, і зміниться сам PDF. Не треба заклеювати помилку білим прямокутником чи шукати файл Word.',
     text_alt='Вікно, у якому редагується рядок оригінального тексту PDF',
+    move='Пересуньте картинку або замініть її',
+    move_p='Торкніться фото, логотипа чи рядка, який уже є в PDF. Перетягніть, потягніть за ріжок, щоб змінити розмір, видаліть або поставте натомість свою картинку. Можна й додати нові фото та логотипи.',
+    move_alt='Оголошення про продаж будинку в Studio Docs на Windows: фото виділене й зменшене',
     plan='Пишіть у планері, який справді працює',
     plan_p='Торкніться місяця, і планер його відкриє, бо посилання всередині PDF працюють. Пишіть стилусом або пальцем, виділяйте, додавайте нотатки й закладки, шукайте на всіх сторінках.',
     plan_alt='Планер на 2027 рік на планшеті Android із виділенням і рукописними позначками',
@@ -82,7 +88,7 @@ UK = dict(
     phone_p='Інструменти внизу, щоб діставати великим пальцем. Відкрийте PDF із пошти чи месенджера через «Поділитися», підпишіть і надішліть копію назад.',
     phone_alts=['Документи в телефоні з обкладинками', 'Підписана форма в телефоні', 'Пошук у PDF у телефоні'],
     more='А ще він',
-    more_items=['Об’єднує кілька PDF в один', 'Переставляє, повертає, вилучає й витягує сторінки', 'Додає фігури, дати, номери сторінок і штампи, як-от «Затверджено»', 'Зберігає підпис для наступного документа', 'Показує список усіх змін перед збереженням', 'Відкриває кілька документів у вкладках', 'Має 10 мов інтерфейсу, зокрема українську'],
+    more_items=['Об’єднує кілька PDF в один', 'Робить PDF з фото чеків чи паперів', 'Переставляє, повертає, вилучає й витягує сторінки', 'Додає фігури, дати, номери сторінок і штампи, як-от «Затверджено»', 'Зберігає підпис для наступного документа', 'Показує список усіх змін перед збереженням', 'Відкриває кілька документів у вкладках', 'Має 10 мов інтерфейсу, зокрема українську'],
     less='Чого він не робить',
     less_items=['Не розпізнає текст у сканах. Скан можна підписати й писати на ньому, але не редагувати його слова.', 'Не накладає КЕП. Ваш підпис — це видиме чорнило на сторінці.', 'Не перетворює PDF на Word чи Excel.', 'Не дає кільком людям працювати в одному файлі одночасно.'],
     faq=[
@@ -174,6 +180,8 @@ def front(t):
 <section class="in" id="what"><div class="lead"><h2>{t['forms']}</h2><p>{t['forms_p']}</p></div>
 <img class="shot" src="{img}forms.webp" alt="{escape(t['forms_alt'])}" width="1600" height="900"></section>
 <section class="in pair"><div><h2>{t['text']}</h2><p>{t['text_p']}</p></div><img src="{img}text.webp" alt="{escape(t['text_alt'])}" width="1400" height="788" loading="lazy"></section>
+<section class="in"><div class="lead"><h2>{t['move']}</h2><p>{t['move_p']}</p></div>
+<img class="shot" src="{img}move.webp" alt="{escape(t['move_alt'])}" width="1600" height="900" loading="lazy"></section>
 <section class="in"><div class="lead"><h2>{t['plan']}</h2><p>{t['plan_p']}</p></div>
 <img class="shot" src="{img}planner.webp" alt="{escape(t['plan_alt'])}" width="1440" height="900" loading="lazy"></section>
 <div class="phones"><div class="in"><div><h2>{t['phone']}</h2><p>{t['phone_p']}</p></div>{phones}</div></div>
