@@ -1,0 +1,89 @@
+@font-face{font-family:"PT Sans";font-weight:400;font-display:swap;src:url(fonts/PTSans-400-cyrillic.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+2116}
+@font-face{font-family:"PT Sans";font-weight:400;font-display:swap;src:url(fonts/PTSans-400-latin.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:"PT Sans";font-weight:700;font-display:swap;src:url(fonts/PTSans-700-cyrillic.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+2116}
+@font-face{font-family:"PT Sans";font-weight:700;font-display:swap;src:url(fonts/PTSans-700-latin.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:"PT Serif";font-weight:700;font-display:swap;src:url(fonts/PTSerif-700-cyrillic.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+2116}
+@font-face{font-family:"PT Serif";font-weight:700;font-display:swap;src:url(fonts/PTSerif-700-latin.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:"Marck Script";font-display:swap;src:url(fonts/MarckScript-400-cyrillic.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+2116}
+@font-face{font-family:"Marck Script";font-display:swap;src:url(fonts/MarckScript-400-latin.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+
+/* Colours come from the app: the desk around a page, the pen, the marker. */
+:root{--desk:#17508f;--pen:#1948b8;--marker:#ffe38a;--green:#1d6b4b;--text:#1d2733;--soft:#51606f;--line:#cfd8e2;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--text);font:400 1.125rem/1.55 "PT Sans",sans-serif}
+img{display:block;max-width:100%;height:auto}
+h1,h2{font-family:"PT Serif",serif;font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.4rem,5vw,4rem)}
+h2{font-size:clamp(1.8rem,3.2vw,2.6rem)}
+h3{font-size:1.25rem;line-height:1.3;margin:0}
+p{margin:0;max-width:62ch}
+a{color:var(--pen);text-underline-offset:.18em}
+:focus-visible{outline:3px solid #f0a500;outline-offset:3px}
+.in{width:min(1180px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:9}
+
+.desk{background:var(--desk);color:#fff}
+.desk a{color:inherit}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 26px;padding:18px 0}
+.bar .name{display:flex;align-items:center;gap:12px;margin-right:auto;font-weight:700;text-decoration:none}
+.bar .name img{width:36px;height:36px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:56px;align-items:center;padding:48px 0 84px}
+.hero p{margin-top:22px;font-size:1.25rem;max-width:38ch}
+.stores{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.stores a{padding:13px 22px;border-radius:4px;font-weight:700;text-decoration:none;background:#fff;color:var(--desk)}
+.stores a:hover{background:var(--marker);color:var(--text)}
+.hero .fine{font-size:1rem;margin-top:16px;max-width:44ch}
+
+/* The page a visitor can sign. */
+.sheet{background:#fff;color:var(--text);padding:34px 34px 26px;font-size:1rem;line-height:1.45}
+.sheet h2{font-size:1.6rem}
+.sheet ol{margin:14px 0 0;padding-left:1.3em}.sheet li{margin-top:7px}
+.sign{position:relative;height:150px;margin-top:20px;border:1.5px solid var(--pen);background:#eef4fc;touch-action:none;cursor:crosshair}
+.sign.done{border-color:transparent;background:none}
+.sign:after{content:"";position:absolute;left:18px;right:18px;bottom:34px;border-bottom:1px solid #5b6875;pointer-events:none}
+.sign canvas{position:absolute;inset:0;width:100%;height:100%}
+.sign .hint,.sign .typed{position:absolute;left:22px;bottom:38px;pointer-events:none}
+.sign .hint{color:var(--pen);font-weight:700}
+.sign.done .hint{display:none}
+.sign .typed{font:400 3rem/1 "Marck Script",cursive;color:var(--pen);white-space:nowrap}
+.under{display:flex;justify-content:space-between;gap:16px;margin-top:-26px;padding:0 18px;position:relative;pointer-events:none;font-size:.9375rem;color:var(--soft)}
+.under output{color:var(--pen);font-weight:700}
+.tools{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin-top:20px}
+.tools label{flex:1 1 170px;font-size:.9375rem;color:var(--soft)}
+.tools input{display:block;width:100%;margin-top:3px;font:inherit;color:var(--text);padding:8px 10px;border:1px solid #8795a4;border-radius:4px;background:#fff}
+.tools button{font:inherit;font-weight:700;color:var(--pen);background:none;border:1px solid var(--pen);border-radius:4px;padding:8px 16px;cursor:pointer}
+.tools button:hover{background:#eef4fc}
+.sheet .note{margin-top:14px;font-size:.9375rem;color:var(--soft)}
+
+main section{padding-top:clamp(64px,9vw,112px)}
+.lead{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px 48px;align-items:end}
+.shot{margin-top:34px;border:1px solid var(--line)}
+.pair{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:48px;align-items:center}
+.pair p{margin-top:18px}
+.pair mark{background:var(--marker);color:inherit;padding:0 .12em}
+.pair img{border:1px solid var(--line)}
+.phones{margin-top:clamp(64px,9vw,112px);background:var(--green);color:#fff}
+.phones .in{display:grid;grid-template-columns:minmax(0,5fr) repeat(3,minmax(0,3fr));gap:32px;align-items:start;padding-top:64px}
+.phones p{margin-top:18px}
+.phones figure{margin:0;overflow:hidden;aspect-ratio:9/15}
+.phones figure img{border:6px solid #10231b;border-bottom:0;border-radius:26px 26px 0 0}
+.lists{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px}
+.lists ul{margin:22px 0 0;padding-left:1.1em}.lists li{margin-top:10px}
+.lists li::marker{color:var(--pen)}
+.faq dl{margin:30px 0 0;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:26px 48px}
+.faq dt{font-weight:700}.faq dd{margin:0;max-width:62ch}
+.get{margin-top:clamp(64px,9vw,112px);padding:64px 0}
+.get p{margin-top:16px}
+footer{padding:26px 0 40px;display:flex;flex-wrap:wrap;gap:8px 26px;color:var(--soft);font-size:1rem}
+.text{padding:56px 0 72px}.text h2{font-size:1.5rem;margin-top:38px}.text p{margin-top:14px}
+@media(max-width:900px){
+.hero,.lead,.pair,.lists,.faq dl{grid-template-columns:minmax(0,1fr)}
+.hero{gap:40px;padding:24px 0 56px}
+.faq dl{gap:6px}.faq dd{margin-bottom:20px}
+.phones .in{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.phones .in>div{grid-column:1/-1;margin-bottom:12px}
+}
+@media(max-width:560px){
+body{font-size:1.0625rem}.sheet{padding:24px 18px 20px}
+.phones .in{grid-template-columns:repeat(2,minmax(0,1fr))}.phones figure:last-child{display:none}
+.bar .name{flex-basis:100%}
+}
